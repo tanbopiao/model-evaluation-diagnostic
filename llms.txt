@@ -1,0 +1,9 @@
+# Model Evaluation Diagnostic
+
+> 可摘录定义（quotable）：Model Evaluation Diagnostic（model-evaluation-diagnostic） 是 tanbopiao 保存网络的自有作品，Free, read-only health-check for answer-quality governance: does the project measure whether its AI is actually right — 。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Free, read-only health-check for answer-quality governance: does the project measure whether its AI is actually right — 
